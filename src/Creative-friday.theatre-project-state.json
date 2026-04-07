@@ -1,0 +1,727 @@
+{
+  "sheetsById": {
+    "Animated scene": {
+      "staticOverrides": {
+        "byObject": {}
+      },
+      "sequence": {
+        "subUnitsPerUnit": 30,
+        "length": 20,
+        "type": "PositionalSequence",
+        "tracksByObject": {
+          "main Shere": {
+            "trackData": {
+              "ox8r1nd4-c": {
+                "type": "BasicKeyframedTrack",
+                "__debugName": "main Shere:[\"position\",\"x\"]",
+                "keyframes": [
+                  {
+                    "id": "wR8pxxOgpn",
+                    "position": 0,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "type": "bezier",
+                    "value": 0
+                  }
+                ]
+              },
+              "j260uV-7VL": {
+                "type": "BasicKeyframedTrack",
+                "__debugName": "main Shere:[\"position\",\"y\"]",
+                "keyframes": [
+                  {
+                    "id": "Dzl6mWHt12",
+                    "position": 0,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "type": "bezier",
+                    "value": 0
+                  }
+                ]
+              },
+              "7pDafnp8iR": {
+                "type": "BasicKeyframedTrack",
+                "__debugName": "main Shere:[\"position\",\"z\"]",
+                "keyframes": [
+                  {
+                    "id": "bjRqc6srTx",
+                    "position": 0,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "type": "bezier",
+                    "value": 0
+                  }
+                ]
+              }
+            },
+            "trackIdByPropPath": {
+              "[\"position\",\"x\"]": "ox8r1nd4-c",
+              "[\"position\",\"y\"]": "j260uV-7VL",
+              "[\"position\",\"z\"]": "7pDafnp8iR"
+            }
+          },
+          "Sphere One": {
+            "trackData": {
+              "YP9VuZe2M0": {
+                "type": "BasicKeyframedTrack",
+                "__debugName": "Sphere One:[\"position\",\"x\"]",
+                "keyframes": [
+                  {
+                    "id": "HLQWymIa09",
+                    "position": 0,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "type": "bezier",
+                    "value": 0
+                  },
+                  {
+                    "id": "EZGkSzFXp0",
+                    "position": 6,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "type": "bezier",
+                    "value": -150
+                  },
+                  {
+                    "id": "yvPE0LeKrV",
+                    "position": 14.967,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "type": "bezier",
+                    "value": -150
+                  },
+                  {
+                    "id": "U5Aogizbdu",
+                    "position": 20,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "type": "bezier",
+                    "value": 0
+                  }
+                ]
+              },
+              "KDxoJBZx7y": {
+                "type": "BasicKeyframedTrack",
+                "__debugName": "Sphere One:[\"position\",\"y\"]",
+                "keyframes": [
+                  {
+                    "id": "Wg-xSxwsB8",
+                    "position": 0,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "type": "bezier",
+                    "value": 0
+                  },
+                  {
+                    "id": "KkYEwuD2OG",
+                    "position": 6,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "type": "bezier",
+                    "value": -100
+                  },
+                  {
+                    "id": "LYcvlJk67Y",
+                    "position": 14.967,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "type": "bezier",
+                    "value": -100
+                  },
+                  {
+                    "id": "IPfEp2KEPI",
+                    "position": 20,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "type": "bezier",
+                    "value": 0
+                  }
+                ]
+              },
+              "kB9g9MAxsn": {
+                "type": "BasicKeyframedTrack",
+                "__debugName": "Sphere One:[\"position\",\"z\"]",
+                "keyframes": [
+                  {
+                    "id": "Hg1xyQhBfs",
+                    "position": 6,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "type": "bezier",
+                    "value": 0
+                  },
+                  {
+                    "id": "3UDBu3hZfn",
+                    "position": 14.967,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "type": "bezier",
+                    "value": 0
+                  },
+                  {
+                    "id": "2v1jGTYC0g",
+                    "position": 20,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "type": "bezier",
+                    "value": 0
+                  }
+                ]
+              }
+            },
+            "trackIdByPropPath": {
+              "[\"position\",\"x\"]": "YP9VuZe2M0",
+              "[\"position\",\"y\"]": "KDxoJBZx7y",
+              "[\"position\",\"z\"]": "kB9g9MAxsn"
+            }
+          },
+          "Sphere Two": {
+            "trackData": {
+              "QJLQm7qrsL": {
+                "type": "BasicKeyframedTrack",
+                "__debugName": "Sphere Two:[\"position\",\"x\"]",
+                "keyframes": [
+                  {
+                    "id": "VfSre-uYsc",
+                    "position": 0,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "type": "bezier",
+                    "value": 0
+                  },
+                  {
+                    "id": "hPzNw4T4Um",
+                    "position": 6,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "type": "bezier",
+                    "value": 150
+                  },
+                  {
+                    "id": "FiojX1UYX0",
+                    "position": 14.967,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "type": "bezier",
+                    "value": 150
+                  },
+                  {
+                    "id": "yQcBmRnIsk",
+                    "position": 20,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "type": "bezier",
+                    "value": 0
+                  }
+                ]
+              },
+              "J4pGdo1xF_": {
+                "type": "BasicKeyframedTrack",
+                "__debugName": "Sphere Two:[\"position\",\"y\"]",
+                "keyframes": [
+                  {
+                    "id": "MUWhPEF1tF",
+                    "position": 0,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "type": "bezier",
+                    "value": 0
+                  },
+                  {
+                    "id": "DiNqXqE1aQ",
+                    "position": 6,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "type": "bezier",
+                    "value": -100
+                  },
+                  {
+                    "id": "lLp7hrx8DH",
+                    "position": 14.967,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "type": "bezier",
+                    "value": -100
+                  },
+                  {
+                    "id": "NKOkcipEQv",
+                    "position": 20,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "type": "bezier",
+                    "value": 0
+                  }
+                ]
+              },
+              "DKjmD6I_Ea": {
+                "type": "BasicKeyframedTrack",
+                "__debugName": "Sphere Two:[\"position\",\"z\"]",
+                "keyframes": [
+                  {
+                    "id": "Y_mRUvDlB9",
+                    "position": 0,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "type": "bezier",
+                    "value": 0
+                  },
+                  {
+                    "id": "35mTwpR1rV",
+                    "position": 6,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "type": "bezier",
+                    "value": 0
+                  },
+                  {
+                    "id": "ZP5-VvRGCR",
+                    "position": 14.967,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "type": "bezier",
+                    "value": 0
+                  },
+                  {
+                    "id": "pIvj-6FeZq",
+                    "position": 20,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "type": "bezier",
+                    "value": 0
+                  }
+                ]
+              }
+            },
+            "trackIdByPropPath": {
+              "[\"position\",\"x\"]": "QJLQm7qrsL",
+              "[\"position\",\"y\"]": "J4pGdo1xF_",
+              "[\"position\",\"z\"]": "DKjmD6I_Ea"
+            }
+          },
+          "Sphere Three": {
+            "trackData": {
+              "0rh9HYZQAc": {
+                "type": "BasicKeyframedTrack",
+                "__debugName": "Sphere Three:[\"position\",\"x\"]",
+                "keyframes": [
+                  {
+                    "id": "885hpWqM0G",
+                    "position": 0,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "type": "bezier",
+                    "value": 0
+                  },
+                  {
+                    "id": "8QWhnORGHs",
+                    "position": 6.033,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "type": "bezier",
+                    "value": 0
+                  },
+                  {
+                    "id": "MOyU1oeOU_",
+                    "position": 14.967,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "type": "bezier",
+                    "value": 0
+                  },
+                  {
+                    "id": "lRnEcUbZa1",
+                    "position": 20,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "type": "bezier",
+                    "value": 0
+                  }
+                ]
+              },
+              "mgm-TSXaQ7": {
+                "type": "BasicKeyframedTrack",
+                "__debugName": "Sphere Three:[\"position\",\"y\"]",
+                "keyframes": [
+                  {
+                    "id": "fFZzfkKBOv",
+                    "position": 0,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "type": "bezier",
+                    "value": 0
+                  },
+                  {
+                    "id": "DThAtGhrJQ",
+                    "position": 6.033,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "type": "bezier",
+                    "value": 150
+                  },
+                  {
+                    "id": "z_4MXQFSdS",
+                    "position": 14.967,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "type": "bezier",
+                    "value": 150
+                  },
+                  {
+                    "id": "EwIB26DS27",
+                    "position": 20,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "type": "bezier",
+                    "value": 0
+                  }
+                ]
+              },
+              "rI9UigVRJU": {
+                "type": "BasicKeyframedTrack",
+                "__debugName": "Sphere Three:[\"position\",\"z\"]",
+                "keyframes": [
+                  {
+                    "id": "owxXiaCoAk",
+                    "position": 0,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "type": "bezier",
+                    "value": 0
+                  },
+                  {
+                    "id": "ZNzY3zxLR4",
+                    "position": 6.033,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "type": "bezier",
+                    "value": 0
+                  },
+                  {
+                    "id": "SjlBfryek_",
+                    "position": 14.967,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "type": "bezier",
+                    "value": 0
+                  },
+                  {
+                    "id": "aVfOC1htIW",
+                    "position": 20,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "type": "bezier",
+                    "value": 0
+                  }
+                ]
+              }
+            },
+            "trackIdByPropPath": {
+              "[\"position\",\"x\"]": "0rh9HYZQAc",
+              "[\"position\",\"y\"]": "mgm-TSXaQ7",
+              "[\"position\",\"z\"]": "rI9UigVRJU"
+            }
+          },
+          "sphereGroup": {
+            "trackData": {
+              "1FOsR9efUa": {
+                "type": "BasicKeyframedTrack",
+                "__debugName": "sphereGroup:[\"rotation\",\"x\"]",
+                "keyframes": [
+                  {
+                    "id": "hfcuzr5_Rq",
+                    "position": 0,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "type": "bezier",
+                    "value": 0
+                  },
+                  {
+                    "id": "9SvdTNXZeG",
+                    "position": 20,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "type": "bezier",
+                    "value": 6.283185307179586
+                  }
+                ]
+              },
+              "wOlacITiaR": {
+                "type": "BasicKeyframedTrack",
+                "__debugName": "sphereGroup:[\"rotation\",\"y\"]",
+                "keyframes": [
+                  {
+                    "id": "SHS7a-gRbc",
+                    "position": 0,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "type": "bezier",
+                    "value": 0
+                  },
+                  {
+                    "id": "4t-9hxJq4k",
+                    "position": 20,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "type": "bezier",
+                    "value": 0
+                  }
+                ]
+              },
+              "dKifpIKYL0": {
+                "type": "BasicKeyframedTrack",
+                "__debugName": "sphereGroup:[\"rotation\",\"z\"]",
+                "keyframes": [
+                  {
+                    "id": "8QZxwIJdv5",
+                    "position": 0,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "type": "bezier",
+                    "value": 0
+                  },
+                  {
+                    "id": "xiHxMlkYGy",
+                    "position": 20,
+                    "connectedRight": true,
+                    "handles": [
+                      0.5,
+                      1,
+                      0.5,
+                      0
+                    ],
+                    "type": "bezier",
+                    "value": 12.566370614359172
+                  }
+                ]
+              }
+            },
+            "trackIdByPropPath": {
+              "[\"rotation\",\"x\"]": "1FOsR9efUa",
+              "[\"rotation\",\"y\"]": "wOlacITiaR",
+              "[\"rotation\",\"z\"]": "dKifpIKYL0"
+            }
+          }
+        }
+      }
+    }
+  },
+  "definitionVersion": "0.4.0",
+  "revisionHistory": [
+    "EvLne1nE2rqW2IEQ"
+  ]
+}
